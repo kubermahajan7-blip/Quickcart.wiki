@@ -2,7 +2,7 @@
 This is a progress log detailing the work done on our semester project.
 
 ## Index
-1. [Week 01: Group Establishment (28/07/25–02/08/25)](./Week-01-Group-Establishment-(28-07-25–02-08-25))
+1. [Week 01: Group Establishment (28/07/25–02/08/25)](Week-1-Group-Establishment)
 2. [Week 02: Topic Selection (04/08/25–16/08/25)](./Week-02-Topic-Selection-(04-08-25–16-08-25))
 3. [Week 03: Requirements Analysis & System Overview (18/08/25–23/08/25)](./Week-03-Requirements-Analysis-&-System-Overview-(18-08-25–23-08-25))
 4. [Week 04: System Architecture Design (28/08/25–02/09/25)](./Week-04-System-Architecture-Design-(28-08-25–02-09-25))
