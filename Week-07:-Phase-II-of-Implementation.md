@@ -4,14 +4,14 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Implemented cart summary and checkout pages. Added feature to display total amount dynamically. Integrated session handling for each user.
 
 ---
 
-### 🔜 Next Plan
-- Write your next goals or tasks here.
+###  Next Plan
+Develop admin panel for product management and transaction tracking.
 
 ---
 
-### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+###  Guide Interaction
+Guide suggested adding user order history and improving database queries for performance.
