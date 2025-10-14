@@ -4,14 +4,14 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Gathered functional and non-functional requirements. Created a list of system modules such as user login, product catalog, shopping cart, and order summary.
 
 ---
 
-### 🔜 Next Plan
-- Write your next goals or tasks here.
+###  Next Plan
+Design the system architecture and select tools and technologies.
 
 ---
 
-### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+###  Guide Interaction
+Discussed the requirement document with the guide. The guide suggested adding admin functionality to manage products.
