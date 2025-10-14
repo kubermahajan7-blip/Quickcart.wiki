@@ -4,7 +4,7 @@
 ---
 
 ### ✅ Activities Completed
--Integrated user authentication and product management modules. Linked product listing with cart functionality. Tested database connectivity and fixed initial bugs.
+Integrated user authentication and product management modules. Linked product listing with cart functionality. Tested database connectivity and fixed initial bugs.
 
 ---
 
