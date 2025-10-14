@@ -9,7 +9,7 @@ Designed the overall system architecture showing connections between frontend, b
 ---
 
 ###  Next Plan
--Start implementation of basic modules — mainly user interface and database setup.
+Start implementation of basic modules — mainly user interface and database setup.
 
 ---
 
