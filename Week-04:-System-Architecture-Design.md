@@ -4,14 +4,14 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Designed the overall system architecture showing connections between frontend, backend, and database. Selected technologies: HTML, CSS, JavaScript, Python (Flask), and MySQL. Created data flow diagrams.
 
 ---
 
 ### 🔜 Next Plan
-- Write your next goals or tasks here.
+-Start implementation of basic modules — mainly user interface and database setup.
 
 ---
 
 ### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+Guide reviewed the architecture and suggested optimizing database schema for better product management.
