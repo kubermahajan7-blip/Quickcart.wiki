@@ -4,14 +4,13 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Researched multiple ideas and finalized the topic “Mini Shopping Cart (Quick Cart)”. Discussed main objectives like product listing, adding to cart, and calculating total price. Prepared a short proposal for guide approval.
 
 ---
 
-### 🔜 Next Plan
-- Write your next goals or tasks here.
-
+###  Next Plan
+-Collect user and system requirements for the shopping cart system
 ---
 
-### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+###  Guide Interaction
+Presented the topic to the guide and received approval with suggestions to include login features and cart management.
