@@ -8,7 +8,7 @@ Researched multiple ideas and finalized the topic “Mini Shopping Cart (Quick C
 
 ---
 
-###  Next Plan
+###  **Next Plan:**
 collect user and system requirements for the shopping cart system.
 ---
 
