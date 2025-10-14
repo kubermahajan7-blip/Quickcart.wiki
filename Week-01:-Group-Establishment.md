@@ -4,14 +4,14 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Formed the project group and assigned individual roles such as frontend developer, backend developer, and documentation manager. Discussed initial project ideas and explored possible web-based systems to work on.
 
 ---
 
-### 🔜 Next Plan
-- Write your next goals or tasks here.
+###  Next Plan
+Shortlist a few project topics and finalize one that is feasible within the semester.
 
 ---
 
-### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+###  Guide Interaction
+Met with the project guide to understand expectations and receive guidance on project selection and structure.
