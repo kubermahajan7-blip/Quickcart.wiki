@@ -8,10 +8,10 @@ Designed the overall system architecture showing connections between frontend, b
 
 ---
 
-### 🔜 Next Plan
+###  Next Plan
 -Start implementation of basic modules — mainly user interface and database setup.
 
 ---
 
-### 👩‍🏫 Guide Interaction
+###  Guide Interaction
 Guide reviewed the architecture and suggested optimizing database schema for better product management.
