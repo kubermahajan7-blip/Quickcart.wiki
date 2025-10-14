@@ -4,14 +4,14 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Implemented basic frontend pages such as Home, Login, and Product List. Connected the frontend with backend routes using Flask. Configured the database and inserted sample product data.
 
 ---
 
-### 🔜 Next Plan
-- Write your next goals or tasks here.
+###  Next Plan
+Work on the shopping cart logic — adding, removing, and updating cart items.
 
 ---
 
-### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+###  Guide Interaction
+Guide checked progress and appreciated the responsive frontend design. Recommended adding input validations.
