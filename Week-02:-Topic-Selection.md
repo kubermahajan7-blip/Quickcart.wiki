@@ -4,15 +4,15 @@
 ---
 
 ### ✅ Activities Completed
-Researched multiple ideas and finalized the topic “Mini Shopping Cart (Quick Cart)”. Discussed main objectives like product listing, adding to cart, and calculating total price. Prepared a short proposal for guide approval.
+Researched and finalized topic Mini Shopping Cart (Quick Cart) for an E-commerce website,Defined project goals: product listing, cart operations, and inventory stock control,Prepared topic brief document.
 
 ---
 
 ### **Next Plan:**
 
-Collect user and system requirements for the shopping cart system.
+Gather detailed functional requirements for cart and inventory system.
 
 ---
 
 ###  Guide Interaction
-Presented the topic to the guide and received approval with suggestions to include login features and cart management.
+Guide approved topic,Suggested including product-inventory mapping clearly in database.
