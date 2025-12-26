@@ -4,14 +4,17 @@
 ---
 
 ### ✅ Activities Completed
-Implemented basic frontend pages such as Home, Login, and Product List. Connected the frontend with backend routes using Flask. Configured the database and inserted sample product data.
+Developed login page UI and product listing page.
+Created database tables via Django models (Users, Products, Inventory).
+Inserted sample product stock entries.
+Tested backend server run and DB migrations.
 
 ---
 
 ###  Next Plan
-Work on the shopping cart logic — adding, removing, and updating cart items.
+Build cart UI and start backend linking.
 
 ---
 
 ###  Guide Interaction
-Guide checked progress and appreciated the responsive frontend design. Recommended adding input validations.
+Guide reviewed DB model design and recommended adding inventory quantity validation.
