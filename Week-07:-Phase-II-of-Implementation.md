@@ -4,14 +4,16 @@
 ---
 
 ### ✅ Activities Completed
-Implemented cart summary and checkout pages. Added feature to display total amount dynamically. Integrated session handling for each user.
+Added cart quantity update feature with backend validations.
+Blocked users from selecting cart quantity greater than inventory stock.
+Created admin inventory dashboard prototype UI.
 
 ---
 
 ###  Next Plan
-Develop admin panel for product management and transaction tracking.
+Complete admin inventory panel and sync it with products.
 
 ---
 
 ###  Guide Interaction
-Guide suggested adding user order history and improving database queries for performance.
+Guide reviewed stock restriction logic and approved admin module completion.
