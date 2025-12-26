@@ -4,9 +4,7 @@
 ---
 
 ### ✅ Activities Completed
-Designed architecture: Frontend (HTML/CSS/JS)→ Backend (Django framework)→ Database (MySQL/SQLite as per project).
-Planned inventory module integration layer inside backend.
-Outlined data flow for product display and stock validation before cart actions.
+Designed architecture: Frontend (HTML/CSS/JS) → Backend (Django framework) → Database (MySQL/SQLite as per project).
 ---
 
 ###  Next Plan
