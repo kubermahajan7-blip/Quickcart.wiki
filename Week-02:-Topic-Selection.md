@@ -4,7 +4,9 @@
 ---
 
 ### ✅ Activities Completed
-Researched ideas and finalized topic Mini Shopping Cart (Quick Cart) with Inventory Management,Defined goals: product catalog, cart add/remove/update, and stock control,Prepared topic approval document.
+Researched ideas and finalized topic Mini Shopping Cart (Quick Cart) with Inventory Management.
+Defined goals: product catalog, cart add/remove/update, and stock control.
+Prepared topic approval document.
 
 ---
 
