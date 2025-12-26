@@ -5,10 +5,10 @@
 
 ### ✅ Activities Completed
 Documented:
-Inventory accuracy
-Cart-inventory sync reliability
-Backend response time observations
-UI behavior after inventory update
+Inventory accuracy,
+Cart-inventory sync reliability,
+Backend response time observations,
+UI behavior after inventory update,
 Captured screenshots for documentation.
 
 ---
