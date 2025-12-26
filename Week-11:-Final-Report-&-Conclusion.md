@@ -15,10 +15,10 @@ Future scope (inventory scaling, admin upgrades, multi-user cart sync).
 
 ---
 
-### 🔜 Next Plan
+###  Next Plan
 Submit project and prepare for demo & viva.
 
 ---
 
-### 👩‍🏫 Guide Interaction
+###  Guide Interaction
 Guide appreciated overall system and approved submission.
