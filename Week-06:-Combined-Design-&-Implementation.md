@@ -4,14 +4,17 @@
 ---
 
 ### ✅ Activities Completed
-Integrated user authentication and product management modules. Linked product listing with cart functionality. Tested database connectivity and fixed initial bugs.
+Created cart page UI and connected it with Django views.
+Implemented inventory stock check before adding product to cart.
+Added logic for inventory deduction when item added and stock restore when item removed.
+Performed manual database verification to confirm stock updates.
 
 ---
 
 ###  Next Plan
-Add total cost calculation and checkout functionality.
+Add quantity update restrictions based on inventory limit.
 
 ---
 
 ###  Guide Interaction
-Guide reviewed combined modules and advised focusing on UI improvements and error handling.
+Guide reviewed cart-inventory deduction flow and suggested testing multiple add/remove operations.
