@@ -4,7 +4,9 @@
 ---
 
 ### ✅ Activities Completed
-Collected functional requirements: login, product list, cart operations, admin inventory access, add/update/delete stock,Listed non-functional requirements: responsive UI, fast cart-inventory sync, simple navigation,Documented system constraints like blocking cart additions when stock is unavailable.
+Collected functional requirements: login, product list, cart operations, admin inventory access, add/update/delete stock.
+Listed non-functional requirements: responsive UI, fast cart-inventory sync, simple navigation.
+Documented system constraints like blocking cart additions when stock is unavailable.
 
 ---
 
