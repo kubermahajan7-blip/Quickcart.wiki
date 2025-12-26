@@ -6,6 +6,7 @@
 ### ✅ Activities Completed
 Formed project group and assigned roles (UI design, backend logic, database, and inventory module handling).
 Discussed project objective of building an E-commerce shopping cart system supported by real-time inventory.
+Create GitHub repository and Wiki structure for log book documentation.
 
 ---
 
