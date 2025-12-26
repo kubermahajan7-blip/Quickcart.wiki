@@ -5,7 +5,7 @@
 
 ### ✅ Activities Completed
 Created GitHub repository and Wiki structure for log book documentation.
-Discussed project objective of building an E-commerce shopping cart system supported by real-time inventory.
+
 ---
 
 ###  Next Plan
