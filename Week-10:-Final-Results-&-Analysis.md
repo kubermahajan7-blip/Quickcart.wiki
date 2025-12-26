@@ -13,10 +13,10 @@ Captured screenshots for documentation.
 
 ---
 
-### 🔜 Next Plan
+###  Next Plan
 Start final report writing.
 
 ---
 
-### 👩‍🏫 Guide Interaction
+###  Guide Interaction
 Guide reviewed results and suggested improving clarity in report conclusion.
