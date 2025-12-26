@@ -4,14 +4,19 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Documented:
+Inventory accuracy
+Cart-inventory sync reliability
+Backend response time observations
+UI behavior after inventory update
+Captured screenshots for documentation.
 
 ---
 
 ### 🔜 Next Plan
-- Write your next goals or tasks here.
+Start final report writing.
 
 ---
 
 ### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+Guide reviewed results and suggested improving clarity in report conclusion.
