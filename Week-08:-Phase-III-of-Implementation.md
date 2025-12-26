@@ -4,7 +4,13 @@
 ---
 
 ### ✅ Activities Completed
-Completed the admin dashboard for adding, editing, and deleting products. Implemented the order tracking module for users to view their previous orders. Improved the overall user interface and fixed minor bugs found during integration.
+Completed admin inventory panel with:
+Add stock,
+Update stock quantity,
+Delete stock entries,
+View inventory logs,
+Synced inventory updates to reflect in product catalog.
+Fixed navigation and backend sync bugs.
 
 ---
 
