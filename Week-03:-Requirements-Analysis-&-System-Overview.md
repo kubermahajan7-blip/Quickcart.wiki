@@ -4,14 +4,14 @@
 ---
 
 ### ✅ Activities Completed
-Gathered functional and non-functional requirements. Created a list of system modules such as user login, product catalog, shopping cart, and order summary.
+Listed functional requirements: login, product catalog, add-to-cart, remove-from-cart, update quantity, view cart, and inventory CRUD (add/update/delete stock),Noted constraints like preventing out-of-stock cart additions.
 
 ---
 
 ###  Next Plan
-Design the system architecture and select tools and technologies.
+Design database schema for users, products, cart, and inventory.
 
 ---
 
 ###  Guide Interaction
-Discussed the requirement document with the guide. The guide suggested adding admin functionality to manage products.
+Guide reviewed requirements document,Suggested verifying dataset (products & stock) before cart integration.
