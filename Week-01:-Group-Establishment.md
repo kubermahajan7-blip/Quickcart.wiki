@@ -15,4 +15,5 @@ Finalize the project topic and define modules.
 ---
 
 ###  Guide Interaction
-Initial discussion with guide on documentation structure and topic feasibility ,Guide suggested keeping inventory as a core component.
+Initial discussion with guide on documentation structure and topic feasibility.
+Guide suggested keeping inventory as a core component.
