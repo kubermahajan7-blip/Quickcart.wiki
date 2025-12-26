@@ -4,14 +4,14 @@
 ---
 
 ### ✅ Activities Completed
-Formed the project group and assigned individual roles such as frontend developer, backend developer, and documentation manager. Discussed initial project ideas and explored possible web-based systems to work on.
+Formed the project team and assigned responsibilities (frontend, backend, database, and inventory module handling,Created GitHub repository and initialized Wiki for documentation,Discussed project idea of building a basic E-commerce shopping cart with stock tracking.
 
 ---
 
 ###  Next Plan
-Shortlist a few project topics and finalize one that is feasible within the semester.
+Finalize project topic and define main modules including Inventory Management.
 
 ---
 
 ###  Guide Interaction
-Met with the project guide to understand expectations and receive guidance on project selection and structure.
+Initial meeting with guide to discuss project expectations and log book structure,Guide advised to maintain proper documentation from the beginning.
