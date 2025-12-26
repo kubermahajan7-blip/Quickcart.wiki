@@ -4,14 +4,25 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Tested:
+Login module,
+Product list loading,
+Cart add/remove/update,
+Admin inventory CRUD,
+Cart-inventory stock sync.
+
+Verified edge cases:
+Out-of-stock block working, 
+Remove restores stock correctly, 
+Quantity update limited to inventory max,
+Inventory updates reflect in UI.
 
 ---
 
 ### 🔜 Next Plan
-- Write your next goals or tasks here.
+Collect screenshots and document test results.
 
 ---
 
 ### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+Guide advised testing on different browsers and documenting mismatches if any.
