@@ -4,14 +4,21 @@
 ---
 
 ### ✅ Activities Completed
-- Write your completed tasks here.
+Completed final report including:
+System design,
+Backend (Django) structure,
+Inventory module explanation,
+Cart logic and rules,
+Admin inventory panel features,
+Test results and screenshots,
+Future scope (inventory scaling, admin upgrades, multi-user cart sync).
 
 ---
 
 ### 🔜 Next Plan
-- Write your next goals or tasks here.
+Submit project and prepare for demo & viva.
 
 ---
 
 ### 👩‍🏫 Guide Interaction
-- Mention any meetings or feedback from your guide.
+Guide appreciated overall system and approved submission.
