@@ -4,14 +4,13 @@
 ---
 
 ### ✅ Activities Completed
-Designed the overall system architecture showing connections between frontend, backend, and database. Selected technologies: HTML, CSS, JavaScript, Python (Flask), and MySQL. Created data flow diagrams.
-
+Designed architecture: Frontend (HTML/CSS/JS) → Backend (Django framework) → Database (MySQL/SQLite as per project),Planned inventory module integration layer inside backend,Outlined data flow for product display and stock validation before cart actions.
 ---
 
 ###  Next Plan
-Start implementation of basic modules — mainly user interface and database setup.
+Implement database models and inventory APIs using Django ,Start building UI pages for product and cart.
 
 ---
 
 ###  Guide Interaction
-Guide reviewed the architecture and suggested optimizing database schema for better product management.
+Guide validated architecture and approved Django usage for backend,Suggested modularizing inventory inside Django apps.
