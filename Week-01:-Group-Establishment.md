@@ -4,14 +4,13 @@
 ---
 
 ### ✅ Activities Completed
-Formed the project team and assigned responsibilities (frontend, backend, database, and inventory module handling,Created GitHub repository and initialized Wiki for documentation,Discussed project idea of building a basic E-commerce shopping cart with stock tracking.
-
+Formed project group and assigned roles (UI design, backend logic, database, and inventory module handling) ,Created GitHub repository and Wiki structure for log book documentation ,Discussed project objective of building an E-commerce shopping cart system supported by real-time inventory.
 ---
 
 ###  Next Plan
-Finalize project topic and define main modules including Inventory Management.
+Finalize the project topic and define modules.
 
 ---
 
 ###  Guide Interaction
-Initial meeting with guide to discuss project expectations and log book structure,Guide advised to maintain proper documentation from the beginning.
+Initial discussion with guide on documentation structure and topic feasibility ,Guide suggested keeping inventory as a core component.
