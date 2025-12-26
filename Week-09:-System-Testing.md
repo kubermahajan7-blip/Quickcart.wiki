@@ -19,10 +19,10 @@ Inventory updates reflect in UI.
 
 ---
 
-### 🔜 Next Plan
+###  Next Plan
 Collect screenshots and document test results.
 
 ---
 
-### 👩‍🏫 Guide Interaction
+###  Guide Interaction
 Guide advised testing on different browsers and documenting mismatches if any.
